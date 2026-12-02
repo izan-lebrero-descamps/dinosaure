@@ -48,6 +48,13 @@ export class Dinosaure {
         this.jump();
       }
     });
+
+    // capturar el clic del ratolí o el toc a la pantalla
+    document.getElementById('game').addEventListener('pointerdown', (event) => {
+      if (event.isPrimary && event.button === 0 && !this.isJumping) {
+        this.jump();
+      }
+    });
   }
 
   jump() {
